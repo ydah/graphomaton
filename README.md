@@ -1,27 +1,21 @@
-<div align="center">
-
-# Graphomaton
+<h1 align="center">
+  <a href="https://ydah.github.io/graphomaton/"><img src=".github/gem.svg" width="80" alt=""></a><br>
+  graphomaton
+</h1>
 
 <p align="center">
   <a href="https://rubygems.org/gems/graphomaton"><img src="https://img.shields.io/gem/v/graphomaton?style=flat-square&amp;label=gem&amp;color=319e8c&amp;logo=rubygems&amp;logoColor=white" alt="RubyGems version"></a>
-  <a href="https://rubygems.org/gems/graphomaton"><img src="https://img.shields.io/gem/dt/graphomaton?style=flat-square&amp;label=downloads&amp;color=4d69af" alt="Total RubyGems downloads"></a>
   <a href="graphomaton.gemspec"><img src="https://img.shields.io/badge/Ruby-3.2%2B-cc342d?style=flat-square&amp;logo=ruby&amp;logoColor=white" alt="Ruby &gt;= 3.2.0"></a>
   <a href="https://github.com/ydah/graphomaton/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/graphomaton/ci.yml?style=flat-square&amp;branch=main&amp;label=CI" alt="CI status"></a>
-  <a href="LICENSE.txt"><img src="https://img.shields.io/badge/license-MIT-356aa0?style=flat-square" alt="MIT license"></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/ydah/graphomaton/actions/workflows/codeql.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/graphomaton/codeql.yml?style=flat-square&amp;branch=main&amp;label=CodeQL" alt="CodeQL status"></a>
-  <a href="https://ydah.github.io/graphomaton/"><img src="https://img.shields.io/badge/website-project-317a66?style=flat-square" alt="Website"></a>
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/changelog-history-626b80?style=flat-square" alt="Changelog"></a>
-  <a href="https://github.com/ydah/graphomaton/issues"><img src="https://img.shields.io/github/issues/ydah/graphomaton?style=flat-square&amp;label=issues" alt="Open issues"></a>
-</p>
+<p align="center"><a href="https://ydah.github.io/graphomaton/">Website</a></p>
 
 <p align="center">
   <a href="#installation">Installation</a> · <a href="#quick-start">Quick start</a> · <a href="#examples">Examples</a> · <a href="#contributing">Contributing</a> · <a href="#license">License</a>
 </p>
 
-</div>
+
 
 A Ruby toolkit for validating, analyzing, laying out, and exporting finite state machines as SVG, PNG, PDF, WebP, Mermaid.js HTML, GraphViz DOT, and PlantUML.
 
